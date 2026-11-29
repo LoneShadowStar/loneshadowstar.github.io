@@ -1261,6 +1261,18 @@ var data = {
 			tags: ["pachikar", "alicesoft", "visual novels", "sfw"],
 			hidden: false
 		},
+		{
+			src: ["https://cdn.imgchest.com/files/881a44926015.png", "https://cdn.imgchest.com/files/195a5bfe2940.png", ],
+			thumbnail: "https://cdn.imgchest.com/files/9f0295163a59.png",
+			title: "Noctula's Christmas Gift",
+			artist: "Kalycoris",
+			artist_url: "https://bsky.app/profile/kkalycoris.bsky.social",
+			art_url: null,
+			desc: "A holiday gift comm for a friend as part of a gift exchange I participated in. One of the characters they suggested was Noctula, so I knew from the start who I was going with. I didn't expect the final version to be like a dakamakura, but I still think it turned out great! And the giftee loved it, btw.",
+			date_str: "November 29th, 2026",
+			tags: ["other characters", "fire emblem", "gift comms (sent)", "nsfw"],
+			hidden: false
+		},
 /* Template */
 		{
 			src: [""],
