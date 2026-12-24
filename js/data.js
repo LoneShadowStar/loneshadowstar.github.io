@@ -1039,7 +1039,7 @@ var data = {
 			title: "Sonya Pulls Atlas Closer",
 			artist: "Antjams",
 			artist_url: "https://bsky.app/profile/antjams.bsky.social",
-			art_url: "https://vgen.co/ant_jams/portfolio/showcase/loneshadowstar-s-sonya-atlas-illustration-sketch/cf697fa5-947d-4504-84f2-92565364cd22",
+			art_url: "https://bsky.app/profile/antjams.bsky.social/post/3mpv4qvangk24",
 			desc: "Something a little different this time around. Antjams was an artist I had wanted to comm, but was hesitant at first due to his artstyle not usually being one I work with. After seeing him make THIS, though, I think I'm sold on how good he really is.",
 			date_str: "June 30th, 2026",
 			tags: ["atlas", "sonya", "fire emblem", "sfw"],
@@ -1271,6 +1271,30 @@ var data = {
 			desc: "A holiday gift comm for a friend as part of a gift exchange I participated in. One of the characters they suggested was Noctula, so I knew from the start who I was going with. I didn't expect the final version to be like a dakamakura, but I still think it turned out great! And the giftee loved it, btw.",
 			date_str: "November 29th, 2026",
 			tags: ["other characters", "fire emblem", "gift comms (sent)", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/655289af8fd4.jpg"],
+			thumbnail: "https://cdn.imgchest.com/files/3907df10841f.png",
+			title: "Astrid Dominates",
+			artist: "Darkshini",
+			artist_url: "https://x.com/shini_alonzo",
+			art_url: "https://x.com/shini_alonzo/status/2134108422509314082",
+			desc: "Another holiday gift comm from the same event as the Noctula one, this time with me as the receiver. It's a lot less festive than I expected it to be, but I think it works out pretty nice.",
+			date_str: "December 1st, 2026",
+			tags: ["astrid", "fire emblem", "gift comms (received)", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/13f96d470641.png", "https://cdn.imgchest.com/files/f150805f8ab0.png"],
+			thumbnail: "https://cdn.imgchest.com/files/523144480d52.png",
+			title: "Sonyatlas - The Dance",
+			artist: "MangoSketches",
+			artist_url: "https://bsky.app/profile/mgosketches.bsky.social",
+			art_url: null,
+			desc: "I was going through some old books one day and found one that had an illustration with a pose similar to this piece. The first time I saw it, I immediately thought of Sonya and Atlas, so this comm was born.",
+			date_str: "December 23rd, 2026",
+			tags: ["atlas", "sonya", "fire emblem", "sfw"],
 			hidden: false
 		},
 /* Template */
